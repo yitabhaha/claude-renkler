@@ -1,6 +1,6 @@
-# renkler
+# renkler (Colors)
 
-A Claude Code mod for the terminal: your own prompts sit on a gold band with white text, and inline `code` in replies is drawn in turquoise.
+A Claude Code mod for the terminal: your own prompts sit on a gold band with white text, and inline `code` in replies is drawn in turquoise. Customizable btw. (Don't know if it works on Windows, the only reason this was created is because i couldn't change colors on claude code when i ran it on kitty~fish terminals.)
 
 ## Install
 
@@ -27,3 +27,5 @@ Edit the constants at the top of `hooks/register.tsx`:
 - `PROMPT_BACKGROUND`: prompt band color (default `#8B6508`)
 - `PROMPT_TEXT`: prompt text color (default `#FFFFFF`)
 - `INLINE_CODE`: inline code color (default `#40E0D0`)
+
+## I have no further info yet, if anyone sees any problem, ask claude, it build this...
