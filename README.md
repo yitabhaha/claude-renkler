@@ -28,4 +28,6 @@ Edit the constants at the top of `hooks/register.tsx`:
 - `PROMPT_TEXT`: prompt text color (default `#FFFFFF`)
 - `INLINE_CODE`: inline code color (default `#40E0D0`)
 
-## I have no further info yet, if anyone sees any problem, ask claude, it build this...
+## I have no further info yet, if anyone sees any issue, ask claude, it build this...
+
+"i had no idea claude can create something different and also give me the choice to share it with other ppl, smh."
